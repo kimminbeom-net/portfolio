@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>김민범 | Network Engineer Portfolio</title>
+<style>
+  :root {
+    --ink: #1a2433;
+    --muted: #5b6676;
+    --line: #dde3ea;
+    --accent: #1f4f8f;
+    --bg: #f6f8fa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  main { max-width: 860px; margin: 0 auto; padding: 56px 24px 72px; }
+  header { margin-bottom: 40px; }
+  .role { color: var(--accent); font-weight: 700; letter-spacing: 0.02em; margin: 0 0 6px; }
+  h1 { font-size: 2rem; margin: 0 0 12px; }
+  .summary { color: var(--muted); margin: 0; }
+  .certs { margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap; }
+  .certs span {
+    font-size: 0.85rem; border: 1px solid var(--line); background: #fff;
+    padding: 4px 10px; border-radius: 999px;
+  }
+  .card {
+    background: #fff; border: 1px solid var(--line); border-radius: 10px;
+    padding: 24px 26px; margin-bottom: 18px;
+  }
+  .card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .tag { font-size: 0.8rem; color: var(--muted); margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 0; }
+  .award { font-weight: 700; color: var(--accent); white-space: nowrap; }
+  .meta { color: var(--muted); font-size: 0.92rem; margin: 6px 0 12px; }
+  ul { margin: 0 0 16px; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  .btn {
+    display: inline-block; text-decoration: none; color: #fff; background: var(--accent);
+    padding: 8px 16px; border-radius: 6px; font-size: 0.92rem; font-weight: 600;
+  }
+  .btn:hover { opacity: 0.9; }
+  footer { color: var(--muted); font-size: 0.85rem; margin-top: 32px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="role">Network Engineer</p>
+    <h1>김민범 포트폴리오</h1>
+    <p class="summary">클라우드 아키텍처 전문가 양성과정(2026.07 ~ 2026.12)에서 Cisco 실장비와 ESXi로 수행한 프로젝트입니다.</p>
+    <div class="certs"><span>CCNA</span><span>VCP-VVF</span></div>
+  </header>
+
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <p class="tag">팀 프로젝트(최종)</p>
+        <h2>새길유통 스마트 오피스 구축 및 고도화 사업</h2>
+      </div>
+      <span class="award">최우수팀(1위)</span>
+    </div>
+    <p class="meta">PM(팀장) · 5인 · 총 117대 · 7개 구역 | 담당: 본사 OA망 · 인터넷 경계 · VPN 구역</p>
+    <ul>
+      <li>코어·분배 Back-to-Back vPC와 HSRP로 본사 OA망 이중화</li>
+      <li>이종 통신사 전용선 2회선 + BFD 고속 감지, 이중 장애 시 IPsec VTI 우회 경로, 본사 DMVPN 허브</li>
+      <li>전용선 트래픽 5등급 QoS, 혼잡 시험에서 물류 Ping 200개 전부 도달</li>
+      <li>VRF 망 분리, DHCP Snooping · DAI · Port Security · BPDU Guard 적용</li>
+    </ul>
+    <a class="btn" href="final-project.html" target="_blank" rel="noopener">완료 보고서 보기</a>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <p class="tag">개인 프로젝트(2차)</p>
+        <h2>VM vs. Container</h2>
+      </div>
+      <span class="award">최우수상(1위)</span>
+    </div>
+    <ul>
+      <li>VT-x를 끈 ESXi에서 VM 전원 실패를 재현해 하드웨어 가상화 의존성 확인</li>
+      <li>ESXi 위 Ubuntu VM에 k3s를 구성해 Pod 자동 복구와 3 → 5개 확장 확인</li>
+    </ul>
+    <a class="btn" href="vm-vs-container.pdf" target="_blank" rel="noopener">발표 자료 보기 (PDF)</a>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <p class="tag">개인 프로젝트(1차)</p>
+        <h2>OSPF Neighbor와 경로 학습 메커니즘</h2>
+      </div>
+      <span class="award">장려상(4위)</span>
+    </div>
+    <ul>
+      <li>Wireshark로 Hello · DBD 패킷과 7단계 State 변화 분석</li>
+      <li>MTU 불일치(ExStart 정지)와 Network Type 불일치(FULL 상태에서 경로 미학습)를 재현하고 원인 규명</li>
+    </ul>
+    <a class="btn" href="ospf-neighbor.pdf" target="_blank" rel="noopener">발표 자료 보기 (PDF)</a>
+  </section>
+
+  <footer>© 2026 김민범</footer>
+</main>
+</body>
+</html>
